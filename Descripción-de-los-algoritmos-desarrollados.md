@@ -57,7 +57,7 @@ bool Backtracking::FindPath(int i, int j, int fi, int fj, string direction) {
 
 Pathfinding A*
 
-Consiste en un método donde se encuentra la distancia más corta entre 2 puntos haciendo uso de la fórmula: F = G + H, donde G es el costo de moverse de una celda a otra y H el costo estimado del moviendo de una celda al punto final. Dicho algoritmo fue utilizado para calcular la ruta más corta para que el jugador pueda anotar, aplicado sobre una matriz 5x12.
+Consiste en un método donde se encuentra la distancia más corta entre 2 puntos haciendo uso de la fórmula: F = G + H, donde G es el costo de moverse de una celda a otra y H el costo estimado del moviendo de una celda al punto final, se escogerá la ruta donde los nodos tengan el valor minimo de F. Dicho algoritmo fue utilizado para calcular la ruta más corta para que el jugador pueda anotar, aplicado sobre una matriz 5x12.
 
 ```
 void Astar::search(NodeAStar* startPos, NodeAStar* endPos){
