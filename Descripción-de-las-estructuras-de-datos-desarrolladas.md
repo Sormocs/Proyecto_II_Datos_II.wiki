@@ -15,6 +15,8 @@ vector <data type>: Se utilizó para el desarrollo de algoritmos, donde dicho ve
 
 ```
 
+Node: 
+
 vector<NodeAStar *> openList;
 vector<NodeAStar *> closeList;
 
