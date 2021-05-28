@@ -68,7 +68,6 @@ void Astar::search(NodeAStar* startPos, NodeAStar* endPos){
     this->startPos = startPos;
     this->endPos = endPos;
     openList.push_back(startPos);
-    //Mainly this piece, put the starting node into the openlist and start searching for the next 8 nodes. If the coordinates are too long or return in the closelist, then return. If there is already an openlist, compare the G value of the current node to the node traversed. The G value from the current node to the original parent node If the original G value is relatively large, don't care otherwise, re-assign the G value of the parent node and f. If a new node is added to the openlist until the oppellist is empty or the end point is found
     while (openList.size() > 0){
         current = openList[0];
         if (current->x == endPos->x && current->y == endPos->y){
