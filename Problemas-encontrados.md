@@ -1,1 +1,1 @@
-Los 3 integrantes
+Puede haber una posibilidad de que al enviar mensajes por medio de la comunicación entre sockets, puedan combinarse si se llegan a mandar en un periodo de corto, produciendo pérdida de información.
