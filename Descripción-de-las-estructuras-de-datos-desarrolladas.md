@@ -38,3 +38,25 @@ Player* temp = obst->GetStart();
 ```
 
 En la cual win corresponde a la ventana del juego. La lista permite accedder a los nodos siguientes como previos, por lo que se puede considerar como una lista doblemente enlazada que sirve idoneamente para lo requerido por parte de los jugadores en la interfaz.
+
+***
+## List
+
+Es una lista enlazada básica que posee un inicio denominado como "first" y un atributo de su tamaño. Simplemente se puede añadir nodos al inicio, obtener un nodo con un índice y obtener el tamaño.
+
+## GenList
+
+Es una lista enlazada que hereda de la clase List descrita anteriormente. Es un vector o una matriz bidimensional que contiene de nx2 que guarda las posiciones del rompecabezas.
+
+## GenMatrix
+
+Es una lista enlazada que hereda de la clase List descrita anteriormente. Esta lista incluye nodos básicos enlazados a listas que representan las filas que incluyen vectores.
+Esta matriz tridimensional almacena la posición con la que el algoritmo trabaja y la posición correcta. Cuando toda la matriz se acomoda, el algoritmo se detiene.
+
+
+***
+
+## Node
+
+La clase nodo contiene los datos que se almacenan en las listas enlazadas. Contiene un atributo que es un puntero de tipo void que apunta a cualquier tipo de dato. Para obtener el dato adecuado, se hace un casting para convertirlo en el tipo de dato que se necesita.
+* En este proyecto, el tipo nodo es usado para almacenar enteros, vectores y matrices.
