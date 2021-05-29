@@ -147,21 +147,21 @@ void Astar::countGHF(NodeAStar* sNode, NodeAStar* eNode, int g){
 ## Genetic Algorithm
 
 Busca la solución a un problema mediante la prueba de varias especies a través de generaciones que heredan las cualidades de las mejores especies. Las mejores especies son las que estuvieron más cerca de alcanzar el algoritmo.
-A continuación se muestra el procedimiento utilizado para 
+A continuación se muestra el procedimiento utilizado generar las especies.
 
 ```
-> List* gen = new List();
+List* gen = new List();
 
->     for (int i = 0; i < size; ++i) {
+    for (int i = 0; i < size; ++i) {
 
->         Node* temp = new Node();
->         temp->value = (void*) new GenNode();
->         ((GenNode*) temp->value)->SetInitVals(matSize, maxMoves, matrix);
->         gen->Add(temp);
->     }
+        Node* temp = new Node();
+        temp->value = (void*) new GenNode();
+        ((GenNode*) temp->value)->SetInitVals(matSize, maxMoves, matrix);
+        gen->Add(temp);
+    }
 
->     Node* genNode = new Node();
->     genNode->value = (void*) gen;
->     genList->Add(genNode);
->     genNum++;
+    Node* genNode = new Node();
+    genNode->value = (void*) gen;
+    genList->Add(genNode);
+    genNum++;
 ```
