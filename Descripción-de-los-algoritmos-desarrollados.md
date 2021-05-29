@@ -1,4 +1,4 @@
-Backtracking:
+## Backtracking:
 
 Consiste en una solución recursiva donde se encuentra la primera ruta posible desde 2 puntos en una matriz, aplicando el concepto de "backtracking rat in a maze", donde por medio de recursividad se examinará los caminos posibles hasta que llegue al objetivo, si avanza y queda atrapado, usará las soluciones pasadas para "devolverse". Dicho algoritmo está aplicado a una matriz 5x12.
 
@@ -55,7 +55,7 @@ bool Backtracking::FindPath(int i, int j, int fi, int fj, string direction) {
 
 ```
 
-Pathfinding A*
+## Pathfinding A*
 
 Consiste en un método donde se encuentra la distancia más corta entre 2 puntos haciendo uso de la fórmula: F = G + H, donde G es el costo de moverse de una celda a otra y H el costo estimado del moviendo de una celda al punto final, se escogerá la ruta donde los nodos tengan el valor minimo de F. Dicho algoritmo fue utilizado para calcular la ruta más corta para que el jugador pueda anotar, aplicado sobre una matriz 5x12.
 
