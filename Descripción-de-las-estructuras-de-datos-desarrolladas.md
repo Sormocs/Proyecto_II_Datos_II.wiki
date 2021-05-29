@@ -12,7 +12,7 @@ int A[5][12] =
         };
 ```
 
-## vector <data type>
+vector <data type>
 
  Se utilizó para el desarrollo de algoritmos, donde dicho vector simula una lista, donde en el caso del pathfinding A* se almacenan los nodos en la lista cerrada y la lista abierta, para luego poder realizar los respectivos cálculos.
 
