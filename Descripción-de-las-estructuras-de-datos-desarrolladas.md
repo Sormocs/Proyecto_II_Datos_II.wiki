@@ -44,6 +44,22 @@ En la cual win corresponde a la ventana del juego. La lista permite accedder a l
 
 Es una lista enlazada básica que posee un inicio denominado como "first" y un atributo de su tamaño. Simplemente se puede añadir nodos al inicio, obtener un nodo con un índice y obtener el tamaño.
 
+```
+class List {
+private:
+    Node* first;
+    int length;
+
+public:
+    void Add(Node* node);
+    Node* At(int index);
+
+    int Length();
+
+    void Reset();
+};
+```
+
 ## GenList
 
 Es una lista enlazada que hereda de la clase List descrita anteriormente. Es un vector o una matriz bidimensional que contiene de nx2 que guarda las posiciones del rompecabezas.
